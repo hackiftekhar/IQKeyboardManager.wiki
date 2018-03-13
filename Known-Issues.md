@@ -5,7 +5,7 @@ From Swift 1.2, compiler no longer allows to override `class func load()` method
 ```swift
     IQKeyboardManager.sharedManager().enable = true
 ```
-## 2) IQLayoutGuideConstraint with CocoaPods or Carthage.
+## 2) IQLayoutGuideConstraint with CocoaPods or Carthage. (Below v6.0.0)
 
 For CoacoaPods or Carthage, IQLayoutGuideConstraints may not be visible in storyboard. For a workaround you should set it programmatically
 
@@ -29,12 +29,12 @@ If you set ***[[IQKeyboardManager sharedManager] setEnable:NO]*** and still auto
 
 ***@property enableAutoToolbar :*** It enable/disable automatic creation of toolbar, please set enableAutoToolbar to NO if you don't want to add automatic toolbar.
 
-## 3) Not working when pinning textfield from TopLayoutguide
+## 5) Not working when pinning textfield from TopLayoutguide (Below v6.0.0)
 ([#124](https://github.com/hackiftekhar/IQKeyboardManager/issues/124), [#137](https://github.com/hackiftekhar/IQKeyboardManager/issues/137), [#160](https://github.com/hackiftekhar/IQKeyboardManager/issues/160), [#206](https://github.com/hackiftekhar/IQKeyboardManager/issues/206))
 
 Now IQKeyboardManager can work with topLayoutConstraint and bottomLayoutConstraint with a bit of manual management. Please check below ***Manual Management->Working with TopLayoutGuide and BottomLayoutGuide*** section.
 
-## 5) Toolbar becomes black while popping from a view controller
+## 6) Toolbar becomes black while popping from a view controller
 ([#374](https://github.com/hackiftekhar/IQKeyboardManager/issues/374))
 
 This issue happens when there is a textField active on a view controller and you navigate to another view controller without resigning currently active textField. This is an iOS issue and happens even if you don't integrate library.
@@ -50,7 +50,7 @@ For a workaround, you can resign currently active textField in `viewWillDisappea
     [self.view endEditing:YES];
   }
 ```
-## 6) UI Picker view not showing correctly ios 11 xcode 9 #1020
+## 7) UI Picker view not showing correctly ios 11 xcode 9 #1020
 
 ![image](https://user-images.githubusercontent.com/25176835/30952143-1302278c-a440-11e7-858b-a817166d929d.png)
 
