@@ -45,7 +45,7 @@ To maintain distance between keyboard and textField, now `IQKeyboardManager` fin
 
 ## Renamed API's
 - `sharedManager()` renamed to `shared` for standard naming convension. From now use it like `IQKeyboardManager.shared.enable = true`
-- `viewController()` renamed to `viewContainingController()` due to method name conflict with other third party SDK's. Please see #595 for more info detail.
+- `viewController()` renamed to `viewContainingController()` due to method name conflict with other third party SDK's. Please see [#595](https://github.com/hackiftekhar/IQKeyboardManager/issues/595) for more info detail.
 
 ## Removed/Deprecated API's
 - **IQLayoutGuideConstraint:** This property was introduce to handle constraints related issues we were getting due to pinning with top layout guide, bottom layout guide, safe area, layout margin guides.
