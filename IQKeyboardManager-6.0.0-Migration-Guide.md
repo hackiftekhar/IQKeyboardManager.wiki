@@ -43,6 +43,10 @@ To maintain distance between keyboard and textField, now `IQKeyboardManager` fin
 
   From now `IQKeyboardManager` does not move Navigation bar. Amazingly this new approach handle layout guide constraints issues in far better way than previous, and now we don't have to do any `IQLayoutGuideConstraint` tweaks since it just handle automatically.
 
+## Renamed API's
+- **sharedManager()** is now renamed to **shared** for standard naming convension. From now use it like `IQKeyboardManager.shared.enable = true`
+- **viewController()** is now renamed to **viewContainingController()** due to method name conflict with other third party SDK's. Please see #595 for more info detail.
+
 ## Removed/Deprecated API's
 - **IQLayoutGuideConstraint:** This property was introduce to handle constraints related issues we were getting due to pinning with top layout guide, bottom layout guide, safe area, layout margin guides.
 - **preventShowingBottomBlankSpace:** This property was introduce to handle a case where textField is outside view's bound. Usually at the bottom. Now this property is removed and this case will always handle.
