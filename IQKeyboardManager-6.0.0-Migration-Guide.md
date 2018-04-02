@@ -1,7 +1,7 @@
 [IQKeyboardManager 6.0.0](https://github.com/hackiftekhar/IQKeyboardManager/tree/6.0.0) is the major release.
 To keep this library clean and less painful, 6.0.0 removes some of the tweaks and handle them internally for you.
 
-This guide is provided in order to ease the transition of existing applications using lower version then 6.0.0, as well as explain the design and structure of new and changed functionality.
+This guide is provided in order to ease the transition of existing applications using lower version than 6.0.0, as well as explain the design and structure of new and changed functionality.
 
 ## Older Approach
 To maintain distance between keyboard and textField, `IQKeyboardManager` always find top most view controller which is in view hierarchy. For example:-
