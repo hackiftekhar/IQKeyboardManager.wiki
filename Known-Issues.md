@@ -63,6 +63,8 @@ For a workaround, you can do the following in your view viewDidLoad
 
 ## 8) Toolbar floating at the top
 
+![image](https://user-images.githubusercontent.com/15886508/44581598-ffa1be80-a7a6-11e8-99f3-201e52d0b357.PNG)
+
 This issue happens when the user navigates to another screen while the keyboard is still shown on current screen. 
 
 For a workaround, you can `endEditing` the view in your viewWillDisappear
