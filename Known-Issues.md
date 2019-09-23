@@ -56,7 +56,18 @@ For a workaround, you can resign currently active textField in `viewWillDisappea
 
 This issue happens in Xcode 9 iOS 11 most probably while using UIPickerView. 
 
-For a workaround, you can do the following in your view didload
+For a workaround, you can do the following in your view viewDidLoad
 ```swift
     self.pickerView.translatesAutoresizingMaskIntoConstraints = false
 ```
+
+## 8) Toolbar floating at the top
+
+This issue happens when the user navigates to another screen while the keyboard is still shown on current screen. 
+
+For a workaround, you can `endEditing` the view in your viewWillDisappear
+```swift
+override func viewWillDisappear(_ animated: Bool) {
+   super.viewWillDisappear(animated)
+   view.endEditing(true)
+ }```
