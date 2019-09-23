@@ -72,4 +72,5 @@ For a workaround, you can `endEditing` the view in your viewWillDisappear
 override func viewWillDisappear(_ animated: Bool) {
    super.viewWillDisappear(animated)
    view.endEditing(true)
- }```
+ }
+```
