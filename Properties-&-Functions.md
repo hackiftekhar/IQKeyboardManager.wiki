@@ -92,7 +92,7 @@
 ## UISound handling
 
 ***@property BOOL shouldPlayInputClicks***
-If YES, then it plays inputClick sound on next/previous/done click. Default is NO.
+If YES, then it plays inputClick sound on next/previous/done click. Default is YES.
 
 ## UIAnimation handling
 
